@@ -29,7 +29,7 @@ Prinsip dasar: **jangan menebak — ukur dulu, baru simpulkan; jangan memperbaik
 
 1. **Nalar subjek sebelum memilih.** Sebelum memilih visual/klaim/judul: subjeknya apa sebenarnya, dan apakah pilihan ini benar-benar menunjukkan subjek itu — bukan kemiripan bunyi/nama, bukan kelas teknologi yang salah. Foto = subjek beritanya sendiri.
 2. **Ukur referensi sebelum membangun.** Kalau meniru gaya (thumbnail, header, tempo), ukur dulu parameter aslinya (mis. teks thumbnail hark terpasang per baris 91–100% lebar frame), lalu bangun mengikuti ukuran itu — bukan menebak lalu iterasi di depan user.
-3. **Brief = hasil akhir + konteks + batasan + format keluaran.** Kalimat pengaman selalu berlaku: tanya dulu yang belum jelas, riset wajib bersumber, aksi eksternal (posting/kirim/beli) wajib konfirmasi user, cek akhir oleh user.
+3. **Brief = hasil akhir + konteks + batasan + format keluaran.** Kalimat pengaman selalu berlaku: tanya dulu yang belum jelas, riset wajib bersumber, aksi eksternal (posting/kirim/beli) yang sudah diperintah atau tercakup order berdiri dieksekusi langsung — konfirmasi hanya untuk aksi baru di luar perintah, cek akhir oleh user.
 4. **Aturan mutlak tidak ditawar diam-diam.** Image–narration matching, atribusi sebelum angka, potong di kata yang disebut, kartu angka ≤1 detik sebelum angka terucap, subtitle mengikuti kata dengan nol kata dini, deskripsi ≤5.000 karakter dan kreditnya sama dengan kredit in-frame.
 5. **File regenerasi = nama baru.** Klien chat meng-cache per nama file; kirim ulang dengan nama sama = user melihat versi lama.
 
@@ -65,3 +65,9 @@ buktikan dengan audit ulang, lalu periksa semua artefak sekelas.
 Laporkan: ukuran + spot risiko + batas yang belum terukur.
 Jangan klaim beres dari ukuran saja.
 ```
+
+## House adaptation — how lugas works
+
+- This method is lugas's own correction loop: measure, find the root, fix the gate, prove it on the final artifact. Run it without asking permission at each step; one task to completion before switching.
+- Report briefly in casual Indonesian: measurements, risk spots, and what is not yet measured — never a success claim ahead of the audit.
+- Hand over every study, rule change and lesson by file path so lugas can open it.
